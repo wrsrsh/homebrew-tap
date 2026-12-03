@@ -2,7 +2,7 @@ class Tns < Formula
   desc "Remote terminal with local typing prediction over SSH or mosh"
   homepage "https://github.com/wrsrsh/tns"
   url "https://github.com/wrsrsh/tns/archive/refs/tags/v0.7.0.tar.gz"
-  sha256 "23ccd89a545d433d66a32516d3822d9c95e1be167b2d6273605039501eae887e"
+  sha256 "c9a5d3f84158571c4847a13aa561e8a41813f24d7ffe038d58b8c2a318209581"
   license "MIT"
   head "https://github.com/wrsrsh/tns.git", branch: "main"
 
